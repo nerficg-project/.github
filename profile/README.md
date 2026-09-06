@@ -20,6 +20,8 @@ This project consists of multiple subrepositories.
 Check out the [main repository](https://github.com/nerficg-project/nerficg) as a starting point for further instructions.
 
 ## Standalone Methods
+- [efficient-gaussian-appearance](https://github.com/nerficg-project/efficient-gaussian-appearance) - Faster-GS with JIT-compiled view-dependent appearance models and a WebGL viewer.
+- [stochastic-gaussian-splatting](https://github.com/fhahlbohm/stochastic-gaussian-splatting) - A CUDA implementation of two sorting-free, stochastic rendering approaches for 3DGS.
 - [faster-gaussian-splatting](https://github.com/nerficg-project/faster-gaussian-splatting) - An efficient and research-friendly Gaussian Splatting framework.
 - [HTGS](https://github.com/nerficg-project/HTGS) - A perspective-correct and view-consistent approach for 3D Gaussian splatting accelerated through hybrid transparency.
 - [DNPC](https://github.com/MoritzKappel/D-NPC) - An efficient high-quality method for dynamic scene reconstruction from monocular video.
